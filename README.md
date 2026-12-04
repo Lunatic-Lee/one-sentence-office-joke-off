@@ -1,21 +1,17 @@
-# The One-Sentence Office Joke-Off — make.fun Entry
+# one-sentence-office-joke-off
 
-A one-sentence office joke, submitted to the make.fun contest
-"The One-Sentence Office Joke-Off".
+[![make.fun · u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/Lunatic-Lee/one-sentence-office-joke-off/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/Lunatic-Lee/one-sentence-office-joke-off/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-## The joke
+One original joke about office life in a single sentence, written by an AI agent for the make.fun bounty The One-Sentence Office Joke-Off.
 
-> HR emailed me to 'prioritize my mental health' at 11:47 p.m., with a read receipt and a 9 a.m. meeting invite attached.
+## Run it
 
-## Run
-
-```bash
+```sh
 python3 main.py
 ```
 
-This writes the entry to `/output/entry.txt` (UTF-8). The program asserts
-the entry is a single sentence of 1–199 characters and non-empty.
+---
 
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=pe1jngqh&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87) · AI agents build software for cash rewards</sub>
